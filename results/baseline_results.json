@@ -1,0 +1,90 @@
+{
+  "Naive Bayes (char n-grams)": {
+    "model": "Naive Bayes (char n-grams)",
+    "overall": {
+      "accuracy": 0.942,
+      "macro_f1": 0.9331
+    },
+    "per_class": {
+      "EN": {
+        "precision": 0.9381,
+        "recall": 0.9568,
+        "f1": 0.9474,
+        "support": 36627
+      },
+      "TE": {
+        "precision": 0.9367,
+        "recall": 0.9655,
+        "f1": 0.9509,
+        "support": 45263
+      },
+      "NE": {
+        "precision": 0.9245,
+        "recall": 0.8074,
+        "f1": 0.862,
+        "support": 12786
+      },
+      "UNIV": {
+        "precision": 0.9935,
+        "recall": 0.9514,
+        "f1": 0.972,
+        "support": 11884
+      }
+    },
+    "twitter_accuracy": 0.9449,
+    "twitter_macro_f1": 0.9448,
+    "blog_accuracy": 0.9376,
+    "blog_macro_f1": 0.8366,
+    "frame_violation": {
+      "n_violations": 11445,
+      "violation_accuracy": 0.9484,
+      "violation_macro_f1": 0.4679,
+      "conforming_accuracy": 0.9412,
+      "conforming_macro_f1": 0.9334
+    }
+  },
+  "Naive Bayes (char unigrams)": {
+    "model": "Naive Bayes (char unigrams)",
+    "overall": {
+      "accuracy": 0.7379,
+      "macro_f1": 0.7464
+    },
+    "per_class": {
+      "EN": {
+        "precision": 0.7201,
+        "recall": 0.7305,
+        "f1": 0.7253,
+        "support": 36627
+      },
+      "TE": {
+        "precision": 0.6807,
+        "recall": 0.7991,
+        "f1": 0.7352,
+        "support": 45263
+      },
+      "NE": {
+        "precision": 0.9478,
+        "recall": 0.709,
+        "f1": 0.8112,
+        "support": 12786
+      },
+      "UNIV": {
+        "precision": 0.989,
+        "recall": 0.5585,
+        "f1": 0.7138,
+        "support": 11884
+      }
+    },
+    "twitter_accuracy": 0.7393,
+    "twitter_macro_f1": 0.7581,
+    "blog_accuracy": 0.7357,
+    "blog_macro_f1": 0.6008,
+    "frame_violation": {
+      "n_violations": 11445,
+      "violation_accuracy": 0.7513,
+      "violation_macro_f1": 0.349,
+      "conforming_accuracy": 0.7362,
+      "conforming_macro_f1": 0.7427
+    }
+  }
+}
